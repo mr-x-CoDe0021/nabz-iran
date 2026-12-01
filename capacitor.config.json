@@ -1,0 +1,6 @@
+{
+  "appId": "ir.nabz.dashboard",
+  "appName": "نبض ایران",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

@@ -1,0 +1,20 @@
+{
+  "name": "نبض ایران و جهان | طلا، ارز، هواشناسی و اخبار",
+  "short_name": "نبض ایران",
+  "description": "اپلیکیشن قیمت لحظه‌ای طلا، نقره، ۲۶ ارز جهانی، هواشناسی ۳۱ استان ایران و اخبار روز",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "fa-IR",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
